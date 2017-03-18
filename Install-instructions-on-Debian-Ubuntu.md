@@ -1,0 +1,39 @@
+# Install instructions on Debian/Ubuntu
+
+## Download and install needed packages
+```
+sudo apt-get install libsfml-dev libboost-dev
+```
+
+## Clone TGUI and SpeedBlocks
+Go to a directory where you want to put your software.
+```
+git clone git://github.com/texus/TGUI
+git clone git://github.com/kroyee/SpeedBlocks`
+```
+
+## Compile and install TGUI
+```
+cd TGUI
+cmake .
+make
+sudo make install
+```
+Instead of the last step you might do
+```
+sudo checkinstall -D
+```
+instead.
+
+## Compile and install TGUI
+Go back to your software folder and build Speedblocks with a simple make.
+```
+cd SpeedBlocks
+make
+```
+
+## Run SpeedBlocks
+In your SpeedBlocks folder start the following executable:
+```
+./sfml
+```
