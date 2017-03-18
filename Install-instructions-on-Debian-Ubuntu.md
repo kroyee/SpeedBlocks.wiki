@@ -9,7 +9,7 @@ sudo apt-get install libsfml-dev libboost-dev
 Go to a directory where you want to put your software.
 ```
 git clone git://github.com/texus/TGUI
-git clone git://github.com/kroyee/SpeedBlocks`
+git clone git://github.com/kroyee/SpeedBlocks
 ```
 
 ## Compile and install TGUI
