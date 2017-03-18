@@ -25,7 +25,7 @@ sudo checkinstall -D
 ```
 instead.
 
-## Compile and install TGUI
+## Compile SpeedBlocks
 Go back to your software folder and build Speedblocks with a simple make.
 ```
 cd SpeedBlocks
