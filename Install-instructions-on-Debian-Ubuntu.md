@@ -19,11 +19,10 @@ cmake .
 make
 sudo make install
 ```
-Instead of the last step you might do
+Instead of the last step you might want do
 ```
 sudo checkinstall -D
 ```
-instead.
 
 ## Compile SpeedBlocks
 Go back to your software folder and build Speedblocks with a simple make.
