@@ -38,4 +38,5 @@ For the debug configuration, add files with ``-d`` in the filename. For the rele
 
 # Running SpeedBlocks
 1. Copy SFML DLLs (``C:\dev\SFML-2.4.2\bin``) and TGUI DLLs (``C:\dev\TGUI-0.7\lib``) into the output directory (depending on configuration, either ``C:\dev\SpeedBlocks\bin\Debug`` or ``C:\dev\SpeedBlocks\bin\Release``).
-2. Run from IDE or .exe file.
+2. Copy ``libgcc_s_sjlj-1.dll`` and ``libstdc++-6.dll`` from ``C:\Program Files (x86)\CodeBlocks\MinGW\bin`` into the output directory.
+3. Run from IDE or .exe file.
