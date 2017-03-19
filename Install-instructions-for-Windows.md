@@ -4,7 +4,7 @@
 | [Code::Blocks](http://www.codeblocks.org) | codeblocks-16.01mingw-setup.exe |
 | [SFML 2.4.2](http://www.sfml-dev.org) | GCC 4.9.2 TDM(SJLJ) -> SFML-2.4.2-windows-vc14-64-bit.zip |
 | [TGUI 0.7.3](https://tgui.eu) | MinGW 4.9.2 TDM (SJLJ) -> TGUI-0.7.3-mingw-4.9.2-tdm-32bit-for-SFML-2.4.2 |
-| [Boost C++](http://www.boost.org) | -> boost_1_63_0.7z |
+| [Boost C++](http://www.boost.org) | boost_1_63_0.7z |
 
 # Get source
 ```sh
