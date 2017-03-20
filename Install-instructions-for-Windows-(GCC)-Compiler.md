@@ -2,7 +2,7 @@
 | Files | Description |
 | -- | -- |
 | [Code::Blocks](http://www.codeblocks.org) | codeblocks-16.01mingw-setup.exe |
-| [SFML 2.4.2](http://www.sfml-dev.org) | GCC 4.9.2 TDM(SJLJ) -> SFML-2.4.2-windows-vc14-32-bit.zip |
+| [SFML 2.4.2](http://www.sfml-dev.org) | GCC 4.9.2 TDM(SJLJ) -> SFML-2.4.2-windows-gcc-4.9.2-tdm-32-bit |
 | [TGUI 0.7.3](https://tgui.eu) | MinGW 4.9.2 TDM (SJLJ) ->   TGUI-0.7.3-mingw-4.9.2-tdm-32bit-for-SFML-2.4.2.zip |
 | [Boost C++](http://www.boost.org) | boost_1_63_0.7z |
 
