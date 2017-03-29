@@ -5,7 +5,7 @@ Run the executable!
 If you run into problems, try running `ldconfig` to update your dynamic linker runtime bindings.
 
 # Other linux distros
-You need SFML and TGUI to run the executable.
+You need SFML, TGUI and libcurl to run the executable.
 Check if it's available from your packet manager, otherwise follow the links below.
 
 [SFML](https://www.sfml-dev.org/download/sfml/2.4.2/)
@@ -16,3 +16,7 @@ Here you can download the library, or you can build it yourself.
 
 This you will have to build from source.
 You can download 0.7.3 here or follow instructions [here](https://github.com/kroyee/SpeedBlocks/wiki/Install-instructions-on-Debian-Ubuntu)
+
+[libcurl](https://curl.haxx.se/download.html)
+
+Select a none-binary type, since you need the library.
