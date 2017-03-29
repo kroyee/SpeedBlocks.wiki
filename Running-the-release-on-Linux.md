@@ -1,5 +1,5 @@
 # Ubuntu instructions
-`sudo apt-get install libsfml-dev libtgui-dev`
+`sudo apt-get install libsfml-dev libtgui-dev libcurl3`
 
 Run the executable!
 If you run into problems, try running `ldconfig` to update your dynamic linker runtime bindings.
