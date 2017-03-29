@@ -20,3 +20,6 @@ You can download 0.7.3 here or follow instructions [here](https://github.com/kro
 [libcurl](https://curl.haxx.se/download.html)
 
 Select a none-binary type, since you need the library.
+
+# Still does not work?
+Try building the executable yourself. The source is right here in the repository.
