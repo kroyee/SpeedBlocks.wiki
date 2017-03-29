@@ -22,4 +22,4 @@ You can download 0.7.3 here or follow instructions [here](https://github.com/kro
 Select a none-binary type, since you need the library.
 
 # Still does not work?
-Try building the executable yourself. The source is right here in the repository.
+Try building the executable yourself. The source is right below the binaries on the release page.
