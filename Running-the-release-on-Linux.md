@@ -1,4 +1,8 @@
 # Ubuntu instructions
+`sudo add-apt-repository ppa:texus/tgui`
+
+`sudo apt-get update`
+
 `sudo apt-get install libsfml-dev libtgui-dev libcurl3`
 
 Run the executable!
