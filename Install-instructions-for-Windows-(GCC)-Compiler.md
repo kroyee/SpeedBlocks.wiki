@@ -20,7 +20,7 @@ Extract SFML, TGUI, Boost C++ libraries to some location like ``C:\dev\SFML-2.4.
 4. Set project build options.
 
 ## Project build options
-Apply folowing options for both Debug and Release configurations. (Click SpeedBlocks in the tree to apply to Debug and Release.)
+Apply following options for both Debug and Release configurations. (Click SpeedBlocks in the tree to apply to Debug and Release.)
 
 ### Search directories / Compiler
 - ``C:\dev\SFML-2.4.2\include``
