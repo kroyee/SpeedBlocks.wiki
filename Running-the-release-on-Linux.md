@@ -1,4 +1,4 @@
-The executable will only run on a 64-bit system. If you have a 32-bit system will will have to build the source yourself.
+The executable will only run on a 64-bit system. If you have a 32-bit system you will have to build the source yourself.
 
 # Ubuntu instructions
 `sudo add-apt-repository ppa:texus/tgui`
