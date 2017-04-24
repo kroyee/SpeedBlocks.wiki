@@ -1,5 +1,3 @@
-# Building on Windows
-
 ## Visual Studio 2015 Build
 1. Ensure __git__ is in __PATH__
 2. Open a command prompt in the repository's root directory
