@@ -1,4 +1,24 @@
 ## Changelog
+# 0.1.2
+- Tournament support! Daily tournament at 7pm CET or create your own tournament
+- Added a list of connected players in the Lobby
+- You can now practice play while you're dead and waiting for a new game
+- Added a duration multiplier to lines sent, 10% extra per 1 minute elapsed
+- Graphical performance output is now available (can be disabled in options)
+- Changed chat key to behave more like in Cultris
+- Opponents combo timers are now visible
+- Added spam check for the chat
+- Made the max speed of the pieces a lot faster if you play for a long time
+- Fixed a bug where the current piece was visible on opponents fields during countdown
+
+[SpeedBlocks homepage](https://speedblocks.se)
+
+Tons of code improvements to make the code more manageable
+- Reworked playField class to do all drawing and game text handling internally
+- Created a baseGui class to derive GUI units from, and changed all interface parts into subclasses that internally handles their responsibilities
+- Optimized the network code a bit more
+- Changed the overall organization of where to store the header and source files in the project
+
 # 0.1.1
 - Accounts and ranking now available! See more below.
 - Combotimer will not reset until you start next combo
