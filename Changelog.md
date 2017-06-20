@@ -1,4 +1,10 @@
 ## Changelog
+# 0.1.3
+- Challenges added with Race (40L) and Cheese
+- Leaderboard with results and replays
+- Blocking made considerably less efficient to avoid overly long games
+- Some minor bug fixes
+
 # 0.1.2
 - Tournament support! Daily tournament at 7pm CET or create your own tournament
 - Added a list of connected players in the Lobby
