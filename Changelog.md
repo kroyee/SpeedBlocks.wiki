@@ -1,4 +1,18 @@
 ## Changelog
+# 0.1.4
+- Added spectator mode, currently only used for tournament games
+- Server will now verify the clients game clock and kick the player if it get to out of sync
+- Cheese challenge will no longer stack holes on top of each other. The leaderboard will be reset due to this change
+- Decreased combo time gained and combo exponent slightly for balance
+- Added a register button to the login screen that launches a browser to https://speedblocks.se
+- Pressing enter will now be equivalent to pressing yes on the "Are you sure you want to leave/quit" screen
+- Tournament list now refreshes automatically, refresh button was removed
+
+Fixes
+- Changed randomizer to use a self-defined ditribution to ensure that it will behave exactly the same in the future no matter what OS and compiler versions are being used
+- Right name and avg BPM (at end of round) will now be displayed when watching replays. Will NOT work on old replays
+- Hides "Start challenge" button when watching replays
+
 # 0.1.3
 - Challenges added with Race (40L) and Cheese
 - Leaderboard with results and replays
