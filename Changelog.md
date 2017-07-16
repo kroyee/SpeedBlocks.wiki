@@ -1,4 +1,12 @@
 ## Changelog
+# 0.1.5
+- You can now join a 1vs1 matchmaking queue and get paired up for Bo7 matches with other players
+- Added a icon for the game. Will need to be improved with OS specific solutions for Win and Mac
+- Fixed your own gamefield being drawn when spectating
+- Moved piece spawn 2 squares up to increase survivability
+- Added display of tournament grades, and added weekly, monthly and grand slam tournaments (every 3 months)
+- Reworked how replays are stored, replay size has been decreased by 80%. Converted old replays to new format.
+
 # 0.1.4
 - Added spectator mode, currently only used for tournament games
 - Server will now verify the clients game clock and kick the player if it get to out of sync
