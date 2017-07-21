@@ -1,4 +1,10 @@
 ## Changelog
+# 0.1.6
+- Consecutive blocks will no longer freeze incoming lines longer then maximum 1000ms
+- Decreased time gained for combos slightly to compensate for blocking being harder
+- Scrollbar position in now preserved when room/tournament list id update
+- Hide sign up button on aborted tournaments
+
 # 0.1.5
 - You can now join a 1vs1 matchmaking queue and get paired up for Bo7 matches with other players
 - Added a icon for the game. Will need to be improved with OS specific solutions for Win and Mac
