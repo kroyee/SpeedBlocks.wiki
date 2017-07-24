@@ -1,4 +1,8 @@
 ## Changelog
+# 0.1.7
+- Fixed crash issue and corrected display of lines blocked
+- Errors that slipped through in the last release, made a new one to make sure everyone updates
+
 # 0.1.6
 - Consecutive blocks will no longer freeze incoming lines longer then maximum 1000ms
 - Decreased time gained for combos slightly to compensate for blocking being harder
