@@ -1,4 +1,24 @@
 ## Changelog
+# 0.1.10
+This release doesn't offer anything new as far as in-game content go.
+It does however give a proper installer (for Win/Linux, Mac still uses a compressed archive of an .app) that has the ability to patch itself when the server updates. So once this is installed on your system you should not have to do any more manual updating, it will be handled automatically when you connect to the server and a new release is available.
+
+The Linux version has also been updated to come shipped with all needed dependencies, so it should now run out-of-the-box on any system newer then Ubuntu 16.04 (or equivalent).
+
+There is also a bug-fix for practice playing that was broken in the previous release.
+
+# 0.1.9
+- Menu button can now be re-bound in options
+- Animated background will start disabled if that option was chosen
+- Games perspective (width/height ratio) is preserved when resizing the window again
+- Removed the old fieldbackground and replaced it with a slider to set brightness + options for displaying lines on the field in 3 styles and 2 colors
+- APM and exp-bar in score screen now works as intended. APM = attack per minute = lines sent + lines blocked / minute. An alternative to SPM that take blocked lines into account.
+- Long chat messages will display properly.
+
+Some notes on the new GUI:
+- Whenever you are connected to the server you can use Enter to chat. Use tab (while the chat is active) to switch where the message is sent. Use /w nickname to send private messages to a player.
+- The scorescreen now toggle on and off as you press the button binded to it. Players can be selected on the scorescreen (small visual improvement).
+
 # 0.1.8
 - Reworked the GUI, added an animated background, completely new score/chat display, 2 different themes (dark and light), you can set the transparency of the ghost piece
 - Combo lines sent was reworked. The exponential curve is now much more flat. This mostly effects the high combos (10+). Before the curve got very steep after a while and as an example one 16-combo would send as much lines as a 14-combo + 10-combo. Now the <10 combos will send 1-2 lines more, and the increase above 10 is not as drastic as before.
