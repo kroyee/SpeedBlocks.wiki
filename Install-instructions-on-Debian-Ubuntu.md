@@ -2,7 +2,7 @@
 
 ## Download and install needed packages
 ```
-sudo apt-get install libsfml-dev libboost-dev
+sudo apt-get install libsfml-dev
 ```
 
 ## Clone TGUI and SpeedBlocks
