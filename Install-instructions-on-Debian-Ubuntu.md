@@ -15,6 +15,7 @@ git clone git://github.com/kroyee/SpeedBlocks
 ## Compile and install TGUI
 ```
 cd TGUI
+git checkout 0.7
 cmake .
 make
 sudo make install
@@ -29,11 +30,12 @@ to use your package manager (of course you need to install the package checkinst
 Go back to your software folder and build Speedblocks with a simple make.
 ```
 cd SpeedBlocks
+cmake .
 make
 ```
 
 ## Run SpeedBlocks
 In your SpeedBlocks folder start the following executable:
 ```
-./sfml
+./SpeedBlocks
 ```
